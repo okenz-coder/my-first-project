@@ -1,0 +1,120 @@
+h1, nav {
+  display: inline-block;
+  vertical-align: middle; 
+  }
+
+  h1 {
+  margin-left: 45px; 
+  }
+  
+  nav {
+  margin-left: 279px;
+  position: static;  
+  }
+
+  nav a {
+  text-decoration: none;
+  margin-right: 50px;
+  }
+
+  .hero {       
+  text-align: center; 
+}
+.hero{
+  height: 100vh;
+  width: 100%;
+  background-image: url(../assingment/images/2365109e754c6441b8c37e562c1eb6596763b235.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.second {
+  display: flex; 
+  align-items: flex-start; 
+  gap: 40px; 
+  margin-left: 113px;
+  margin-top: 50px;
+}
+
+.text-group {
+  display: flex;
+  flex-direction: column; 
+  max-width: 800px;       
+}
+
+.second img {
+  width: 587px;
+  height: 794px;
+}
+
+.float-left {
+  float: left;
+  margin-right: 20px; 
+  margin-bottom: 15px;
+  width: 104.5px;
+  height: 156.75px;
+  border-radius: 100px;
+  margin: bottom 90px;;
+}
+   
+.second{
+  margin-bottom: 50px;
+}
+
+.area {
+  float: left;
+}
+
+.container-text {
+  float: left; 
+}
+
+
+@media (max-width:750px) {
+.hero{
+  font-size: 2rem;
+}
+
+.hero  .second p{
+  font-size: 1rem;
+}
+
+.button {
+  flex-direction: column;
+}
+
+h1, nav{
+  gap: 10px;
+}
+
+}
+
+.search-bar{
+  padding: 12px 20px;
+  width: 300px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  margin-bottom: 40px;
+  margin-left: 40%;
+}
+
+input[type=text] {
+  background-image: url('../assingment/images/Find\ User\ Male.png'); 
+  background-position: 300px center; 
+  background-repeat: no-repeat;
+  padding-left: 40px; 
+  
+}
+
+
+hr{
+  width: 100px; 
+  border: 1px solid burlywood;
+  margin-right: 625px;
+
+}
+
+
+
+
